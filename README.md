@@ -21,6 +21,8 @@ I work on AWS cloud infrastructure, agentic engineering, and accelerated softwar
   auction house once an hour. [Architecture](https://andrewchemis.dev/projects/forever-ledger.html).
 - **[Estate sales receipts](https://andrewchemis.dev/projects/estate-sales.html)**: turns a photo of a handwritten receipt into typed
   data for tax software. Claude on Amazon Bedrock reads it and a person confirms it. Invite-only.
+- **[Mergescape](https://mergescape.dev)**: a browser idle RPG where only real pull requests earn experience. Its GitHub App is
+  read-only, and it never stores code. [Architecture](https://andrewchemis.dev/projects/mergescape.html).
 - **[andrewchemis.dev](https://andrewchemis.dev)**: my site, in plain HTML and CSS on AWS, with no executable JavaScript on any page.
   [Architecture](https://andrewchemis.dev/projects/andrewchemis-dev.html).
 
